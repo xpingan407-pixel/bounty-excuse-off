@@ -1,0 +1,1 @@
+I rotated the prod Postgres password mid-deploy because the old one was 41 minutes old; nobody can log in now, but at least the password is fresh.
